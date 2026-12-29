@@ -1,0 +1,92 @@
+{
+  "trial_id": "dispatchevo_blind_trial_01",
+  "solver_mode": "independent_blind_subagent",
+  "trial_started_at": "2026-12-29T13:36:25Z",
+  "trial_finished_at": "2026-12-29T13:38:56Z",
+  "trial_wall_time_sec": 151,
+  "graded_at": "2026-12-29T13:38:57.872762+00:00",
+  "runtime": "Python 3.14.10 (Android aarch64, no Docker)",
+  "token_telemetry": "unavailable_from_local_runner",
+  "isolation": "Workspace contained ONLY baseline app/ + instruction.md; zero access to solution/, tests/, milestones/, or audit/.",
+  "unit_tests": {
+    "total": 40,
+    "passed": 40,
+    "failed": 0,
+    "errors": 0,
+    "duration_ms": 361,
+    "exit_code": 0,
+    "failed_tests": [],
+    "error_tests": []
+  },
+  "checkpoints": [
+    {
+      "milestone": "M1",
+      "exit_code": 0,
+      "duration_ms": 115,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "milestone": "M2",
+      "exit_code": 0,
+      "duration_ms": 115,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "milestone": "M3",
+      "exit_code": 0,
+      "duration_ms": 152,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "milestone": "M4",
+      "exit_code": 0,
+      "duration_ms": 110,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "milestone": "M5",
+      "exit_code": 0,
+      "duration_ms": 108,
+      "passed": true,
+      "errors": []
+    }
+  ],
+  "diff_summary": [
+    {
+      "file": "app/db.py",
+      "added": 13,
+      "removed": 3
+    },
+    {
+      "file": "app/fleet_pool.py",
+      "added": 93,
+      "removed": 7
+    },
+    {
+      "file": "app/order_intake.py",
+      "added": 87,
+      "removed": 5
+    },
+    {
+      "file": "app/route_graph.py",
+      "added": 96,
+      "removed": 3
+    },
+    {
+      "file": "app/settlement_hook.py",
+      "added": 184,
+      "removed": 5
+    },
+    {
+      "file": "app/sla_monitor.py",
+      "added": 76,
+      "removed": 3
+    }
+  ],
+  "total_lines_added": 549,
+  "total_lines_removed": 26
+}

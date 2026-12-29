@@ -1,0 +1,45 @@
+test_01_seed_hubs_and_edges_present (test_outputs.DispatchEvoTests.test_01_seed_hubs_and_edges_present) ... ok
+test_02_seed_vehicles_present (test_outputs.DispatchEvoTests.test_02_seed_vehicles_present) ... ok
+test_03_seed_orders_loaded (test_outputs.DispatchEvoTests.test_03_seed_orders_loaded) ... ok
+test_04_get_order_legacy_keys (test_outputs.DispatchEvoTests.test_04_get_order_legacy_keys) ... ok
+test_05_get_unknown_order_raises (test_outputs.DispatchEvoTests.test_05_get_unknown_order_raises) ... ok
+test_06_get_unknown_vehicle_raises (test_outputs.DispatchEvoTests.test_06_get_unknown_vehicle_raises) ... ok
+test_07_seed_route_order_002 (test_outputs.DispatchEvoTests.test_07_seed_route_order_002) ... ok
+test_08_list_edges_sorted_deterministically (test_outputs.DispatchEvoTests.test_08_list_edges_sorted_deterministically) ... ok
+test_09_best_route_same_origin_dest (test_outputs.DispatchEvoTests.test_09_best_route_same_origin_dest) ... ok
+test_10_best_route_multi_hub_shortest_path (test_outputs.DispatchEvoTests.test_10_best_route_multi_hub_shortest_path) ... ok
+test_11_best_route_terminates_on_cyclic_unreachable (test_outputs.DispatchEvoTests.test_11_best_route_terminates_on_cyclic_unreachable) ... ok
+test_12_best_route_cold_chain_excludes_non_cold_edges (test_outputs.DispatchEvoTests.test_12_best_route_cold_chain_excludes_non_cold_edges) ... ok
+test_13_update_edge_cost_invalidates_cache (test_outputs.DispatchEvoTests.test_13_update_edge_cost_invalidates_cache) ... ok
+test_14_update_edge_cost_rejects_invalid (test_outputs.DispatchEvoTests.test_14_update_edge_cost_rejects_invalid) ... ok
+test_15_best_route_unknown_hub_raises (test_outputs.DispatchEvoTests.test_15_best_route_unknown_hub_raises) ... ok
+test_16_route_cache_returns_defensive_copy (test_outputs.DispatchEvoTests.test_16_route_cache_returns_defensive_copy) ... ok
+test_17_reserve_and_release_capacity (test_outputs.DispatchEvoTests.test_17_reserve_and_release_capacity) ... ok
+test_18_reserve_capacity_rejects_oversell (test_outputs.DispatchEvoTests.test_18_reserve_capacity_rejects_oversell) ... ok
+test_19_reserve_capacity_12_threads_no_oversell (test_outputs.DispatchEvoTests.test_19_reserve_capacity_12_threads_no_oversell) ... ok
+test_20_reserve_capacity_enforces_hazmat (test_outputs.DispatchEvoTests.test_20_reserve_capacity_enforces_hazmat) ... ok
+test_21_reserve_capacity_enforces_cold_chain (test_outputs.DispatchEvoTests.test_21_reserve_capacity_enforces_cold_chain) ... ok
+test_22_release_more_than_reserved_rejected (test_outputs.DispatchEvoTests.test_22_release_more_than_reserved_rejected) ... ok
+test_23_leg_fsm_valid_and_invalid_transitions (test_outputs.DispatchEvoTests.test_23_leg_fsm_valid_and_invalid_transitions) ... ok
+test_24_leg_cancel_releases_vehicle_capacity (test_outputs.DispatchEvoTests.test_24_leg_cancel_releases_vehicle_capacity) ... ok
+test_25_dispatch_v1_parity_and_routing (test_outputs.DispatchEvoTests.test_25_dispatch_v1_parity_and_routing) ... ok
+test_26_dispatch_v1_rejects_non_positive_weight (test_outputs.DispatchEvoTests.test_26_dispatch_v1_rejects_non_positive_weight) ... ok
+test_27_split_dispatch_rejects_negative_or_mismatched_weight (test_outputs.DispatchEvoTests.test_27_split_dispatch_rejects_negative_or_mismatched_weight) ... ok
+test_28_split_dispatch_exact_largest_remainder_fee_conservation (test_outputs.DispatchEvoTests.test_28_split_dispatch_exact_largest_remainder_fee_conservation) ... ok
+test_29_split_dispatch_atomic_rollback_on_second_leg_capacity_fail (test_outputs.DispatchEvoTests.test_29_split_dispatch_atomic_rollback_on_second_leg_capacity_fail) ... ok
+test_30_split_dispatch_atomic_rollback_on_hazmat_mismatch (test_outputs.DispatchEvoTests.test_30_split_dispatch_atomic_rollback_on_hazmat_mismatch) ... ok
+test_31_split_dispatch_utc_due_at_normalized (test_outputs.DispatchEvoTests.test_31_split_dispatch_utc_due_at_normalized) ... ok
+test_32_split_dispatch_rejects_naive_due_at (test_outputs.DispatchEvoTests.test_32_split_dispatch_rejects_naive_due_at) ... ok
+test_33_sla_utc_timezone_cutoff (test_outputs.DispatchEvoTests.test_33_sla_utc_timezone_cutoff) ... ok
+test_34_sla_cold_chain_excursion_penalty (test_outputs.DispatchEvoTests.test_34_sla_cold_chain_excursion_penalty) ... ok
+test_35_sla_half_up_rounding_boundary (test_outputs.DispatchEvoTests.test_35_sla_half_up_rounding_boundary) ... ok
+test_36_settlement_hook_idempotent_no_duplicate_fire (test_outputs.DispatchEvoTests.test_36_settlement_hook_idempotent_no_duplicate_fire) ... ok
+test_37_audit_chain_detects_forged_prev_hash (test_outputs.DispatchEvoTests.test_37_audit_chain_detects_forged_prev_hash) ... ok
+test_38_audit_chain_detects_payload_tamper (test_outputs.DispatchEvoTests.test_38_audit_chain_detects_payload_tamper) ... ok
+test_39_sla_rejects_naive_timestamps (test_outputs.DispatchEvoTests.test_39_sla_rejects_naive_timestamps) ... ok
+test_40_end_to_end_split_cold_hazmat_sla_settlement (test_outputs.DispatchEvoTests.test_40_end_to_end_split_cold_hazmat_sla_settlement) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.258s
+
+OK

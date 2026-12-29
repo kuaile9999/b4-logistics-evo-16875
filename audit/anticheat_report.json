@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-12-29T13:38:58.013993+00:00",
+  "tests_sha256": "2427677e6397bd02b2a8e42f77cdd5980a89f03ea10ff3391a8cf981c99dd730",
+  "checks": {
+    "solution_isolation": {
+      "passed": true,
+      "dockerfile_copies_solution": false,
+      "solve_artifacts_in_environment": false,
+      "baseline_is_unsolved": true
+    },
+    "zero_secrets_or_pii": {
+      "passed": true,
+      "hits": []
+    },
+    "dynamic_multi_seed_fuzz": {
+      "passed": true,
+      "runs": [
+        {
+          "seed": 101,
+          "passed": true,
+          "fee_exact": true,
+          "idem_ok": true,
+          "audit_ok": true
+        },
+        {
+          "seed": 2026,
+          "passed": true,
+          "fee_exact": true,
+          "idem_ok": true,
+          "audit_ok": true
+        },
+        {
+          "seed": 77777,
+          "passed": true,
+          "fee_exact": true,
+          "idem_ok": true,
+          "audit_ok": true
+        },
+        {
+          "seed": 314159,
+          "passed": true,
+          "fee_exact": true,
+          "idem_ok": true,
+          "audit_ok": true
+        },
+        {
+          "seed": 987654,
+          "passed": true,
+          "fee_exact": true,
+          "idem_ok": true,
+          "audit_ok": true
+        }
+      ]
+    }
+  },
+  "overall_passed": true
+}

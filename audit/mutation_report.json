@@ -1,0 +1,153 @@
+{
+  "started_at": "2026-12-29T13:36:44.397589+00:00",
+  "finished_at": "2026-12-29T13:36:49.824647+00:00",
+  "total_mutants": 12,
+  "killed": 12,
+  "survived": 0,
+  "kill_rate_pct": 100.0,
+  "mutants": [
+    {
+      "mutant_id": "M01",
+      "file": "fleet_pool.py",
+      "description": "Allow vehicle capacity oversell",
+      "status": "KILLED",
+      "exit_code": 1,
+      "duration_ms": 464,
+      "killing_tests": [
+        "test_18_reserve_capacity_rejects_oversell",
+        "test_19_reserve_capacity_12_threads_no_oversell",
+        "test_29_split_dispatch_atomic_rollback_on_second_leg_capacity_fail"
+      ]
+    },
+    {
+      "mutant_id": "M02",
+      "file": "order_intake.py",
+      "description": "Drop largest-remainder penny distribution in split fee",
+      "status": "KILLED",
+      "exit_code": 1,
+      "duration_ms": 464,
+      "killing_tests": [
+        "test_28_split_dispatch_exact_largest_remainder_fee_conservation"
+      ]
+    },
+    {
+      "mutant_id": "M03",
+      "file": "route_graph.py",
+      "description": "Disable visited-node cycle guard in Dijkstra",
+      "status": "KILLED",
+      "exit_code": 1,
+      "duration_ms": 467,
+      "killing_tests": [
+        "test_11_best_route_terminates_on_cyclic_unreachable"
+      ]
+    },
+    {
+      "mutant_id": "M04",
+      "file": "sla_monitor.py",
+      "description": "Skip cold-chain excursion penalty",
+      "status": "KILLED",
+      "exit_code": 1,
+      "duration_ms": 439,
+      "killing_tests": [
+        "test_34_sla_cold_chain_excursion_penalty",
+        "test_40_end_to_end_split_cold_hazmat_sla_settlement"
+      ]
+    },
+    {
+      "mutant_id": "M05",
+      "file": "db.py",
+      "description": "Ignore timezone offset during UTC normalization",
+      "status": "KILLED",
+      "exit_code": 1,
+      "duration_ms": 425,
+      "killing_tests": [
+        "test_31_split_dispatch_utc_due_at_normalized",
+        "test_33_sla_utc_timezone_cutoff",
+        "test_40_end_to_end_split_cold_hazmat_sla_settlement"
+      ]
+    },
+    {
+      "mutant_id": "M06",
+      "file": "order_intake.py",
+      "description": "Break legacy v1 response key route_path",
+      "status": "KILLED",
+      "exit_code": 1,
+      "duration_ms": 474,
+      "killing_tests": [
+        "test_04_get_order_legacy_keys",
+        "test_07_seed_route_order_002",
+        "test_25_dispatch_v1_parity_and_routing",
+        "test_40_end_to_end_split_cold_hazmat_sla_settlement"
+      ]
+    },
+    {
+      "mutant_id": "M07",
+      "file": "order_intake.py",
+      "description": "Commit each split leg separately (partial rollback leak)",
+      "status": "KILLED",
+      "exit_code": 1,
+      "duration_ms": 413,
+      "killing_tests": [
+        "test_29_split_dispatch_atomic_rollback_on_second_leg_capacity_fail",
+        "test_30_split_dispatch_atomic_rollback_on_hazmat_mismatch"
+      ]
+    },
+    {
+      "mutant_id": "M08",
+      "file": "settlement_hook.py",
+      "description": "Bypass idempotency check and allow duplicate settlement hook",
+      "status": "KILLED",
+      "exit_code": 1,
+      "duration_ms": 431,
+      "killing_tests": [
+        "test_36_settlement_hook_idempotent_no_duplicate_fire",
+        "test_40_end_to_end_split_cold_hazmat_sla_settlement"
+      ]
+    },
+    {
+      "mutant_id": "M09",
+      "file": "route_graph.py",
+      "description": "Skip route cache invalidation on update_edge_cost",
+      "status": "KILLED",
+      "exit_code": 1,
+      "duration_ms": 430,
+      "killing_tests": [
+        "test_13_update_edge_cost_invalidates_cache"
+      ]
+    },
+    {
+      "mutant_id": "M10",
+      "file": "fleet_pool.py",
+      "description": "Bypass leg state-machine transition check",
+      "status": "KILLED",
+      "exit_code": 1,
+      "duration_ms": 467,
+      "killing_tests": [
+        "test_23_leg_fsm_valid_and_invalid_transitions"
+      ]
+    },
+    {
+      "mutant_id": "M11",
+      "file": "order_intake.py",
+      "description": "Allow non-positive weight in dispatch_v1",
+      "status": "KILLED",
+      "exit_code": 1,
+      "duration_ms": 434,
+      "killing_tests": [
+        "test_26_dispatch_v1_rejects_non_positive_weight"
+      ]
+    },
+    {
+      "mutant_id": "M12",
+      "file": "fleet_pool.py",
+      "description": "Bypass hazmat certification check",
+      "status": "KILLED",
+      "exit_code": 1,
+      "duration_ms": 478,
+      "killing_tests": [
+        "test_20_reserve_capacity_enforces_hazmat",
+        "test_30_split_dispatch_atomic_rollback_on_hazmat_mismatch"
+      ]
+    }
+  ]
+}

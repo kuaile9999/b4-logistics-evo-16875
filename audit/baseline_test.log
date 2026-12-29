@@ -1,0 +1,605 @@
+test_01_seed_hubs_and_edges_present (test_outputs.DispatchEvoTests.test_01_seed_hubs_and_edges_present) ... ok
+test_02_seed_vehicles_present (test_outputs.DispatchEvoTests.test_02_seed_vehicles_present) ... ok
+test_03_seed_orders_loaded (test_outputs.DispatchEvoTests.test_03_seed_orders_loaded) ... ok
+test_04_get_order_legacy_keys (test_outputs.DispatchEvoTests.test_04_get_order_legacy_keys) ... ok
+test_05_get_unknown_order_raises (test_outputs.DispatchEvoTests.test_05_get_unknown_order_raises) ... ok
+test_06_get_unknown_vehicle_raises (test_outputs.DispatchEvoTests.test_06_get_unknown_vehicle_raises) ... ok
+test_07_seed_route_order_002 (test_outputs.DispatchEvoTests.test_07_seed_route_order_002) ... ok
+test_08_list_edges_sorted_deterministically (test_outputs.DispatchEvoTests.test_08_list_edges_sorted_deterministically) ... ok
+test_09_best_route_same_origin_dest (test_outputs.DispatchEvoTests.test_09_best_route_same_origin_dest) ... ERROR
+test_10_best_route_multi_hub_shortest_path (test_outputs.DispatchEvoTests.test_10_best_route_multi_hub_shortest_path) ... ERROR
+test_11_best_route_terminates_on_cyclic_unreachable (test_outputs.DispatchEvoTests.test_11_best_route_terminates_on_cyclic_unreachable) ... ERROR
+test_12_best_route_cold_chain_excludes_non_cold_edges (test_outputs.DispatchEvoTests.test_12_best_route_cold_chain_excludes_non_cold_edges) ... ERROR
+test_13_update_edge_cost_invalidates_cache (test_outputs.DispatchEvoTests.test_13_update_edge_cost_invalidates_cache) ... ERROR
+test_14_update_edge_cost_rejects_invalid (test_outputs.DispatchEvoTests.test_14_update_edge_cost_rejects_invalid) ... ERROR
+test_15_best_route_unknown_hub_raises (test_outputs.DispatchEvoTests.test_15_best_route_unknown_hub_raises) ... ERROR
+test_16_route_cache_returns_defensive_copy (test_outputs.DispatchEvoTests.test_16_route_cache_returns_defensive_copy) ... ERROR
+test_17_reserve_and_release_capacity (test_outputs.DispatchEvoTests.test_17_reserve_and_release_capacity) ... ERROR
+test_18_reserve_capacity_rejects_oversell (test_outputs.DispatchEvoTests.test_18_reserve_capacity_rejects_oversell) ... ERROR
+test_19_reserve_capacity_12_threads_no_oversell (test_outputs.DispatchEvoTests.test_19_reserve_capacity_12_threads_no_oversell) ... Exception in thread Thread-12 (worker):
+Exception in thread Thread-2 (worker):
+Exception in thread Thread-4 (worker):
+Exception in thread Thread-9 (worker):
+Exception in thread Thread-1 (worker):
+Exception in thread Thread-5 (worker):
+Traceback (most recent call last):
+Exception in thread Thread-10 (worker):
+Exception in thread Thread-6 (worker):
+Exception in thread Thread-7 (worker):
+Traceback (most recent call last):
+Exception in thread Thread-8 (worker):
+Exception in thread Thread-3 (worker):
+Traceback (most recent call last):
+Exception in thread Thread-11 (worker):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "<workspace>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<workspace>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "<workspace>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+Traceback (most recent call last):
+  File "<workspace>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+Traceback (most recent call last):
+  File "<workspace>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+  File "<workspace>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<workspace>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<workspace>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<workspace>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "tests/test_outputs.py", line 169, in worker
+    self.fleet.reserve_capacity("VEH-STD-1", 20)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "<workspace>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<workspace>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<workspace>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "tests/test_outputs.py", line 169, in worker
+    self.fleet.reserve_capacity("VEH-STD-1", 20)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "<workspace>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "tests/test_outputs.py", line 169, in worker
+    self.fleet.reserve_capacity("VEH-STD-1", 20)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "<workspace>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "tests/test_outputs.py", line 169, in worker
+    self.fleet.reserve_capacity("VEH-STD-1", 20)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "tests/test_outputs.py", line 169, in worker
+    self.fleet.reserve_capacity("VEH-STD-1", 20)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "tests/test_outputs.py", line 169, in worker
+    self.fleet.reserve_capacity("VEH-STD-1", 20)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "tests/test_outputs.py", line 169, in worker
+    self.fleet.reserve_capacity("VEH-STD-1", 20)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "tests/test_outputs.py", line 169, in worker
+    self.fleet.reserve_capacity("VEH-STD-1", 20)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+  File "tests/test_outputs.py", line 169, in worker
+    self.fleet.reserve_capacity("VEH-STD-1", 20)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "tests/test_outputs.py", line 169, in worker
+    self.fleet.reserve_capacity("VEH-STD-1", 20)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+NotImplementedError: Atomic capacity reservation not implemented
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+NotImplementedError: Atomic capacity reservation not implemented
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+NotImplementedError: Atomic capacity reservation not implemented
+  File "<workspace>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+NotImplementedError: Atomic capacity reservation not implemented
+NotImplementedError: Atomic capacity reservation not implemented
+  File "<workspace>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+NotImplementedError: Atomic capacity reservation not implemented
+NotImplementedError: Atomic capacity reservation not implemented
+NotImplementedError: Atomic capacity reservation not implemented
+  File "<workspace>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "tests/test_outputs.py", line 169, in worker
+    self.fleet.reserve_capacity("VEH-STD-1", 20)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+NotImplementedError: Atomic capacity reservation not implemented
+NotImplementedError: Atomic capacity reservation not implemented
+  File "<workspace>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+NotImplementedError: Atomic capacity reservation not implemented
+  File "tests/test_outputs.py", line 169, in worker
+    self.fleet.reserve_capacity("VEH-STD-1", 20)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+NotImplementedError: Atomic capacity reservation not implemented
+FAIL
+test_20_reserve_capacity_enforces_hazmat (test_outputs.DispatchEvoTests.test_20_reserve_capacity_enforces_hazmat) ... ERROR
+test_21_reserve_capacity_enforces_cold_chain (test_outputs.DispatchEvoTests.test_21_reserve_capacity_enforces_cold_chain) ... ERROR
+test_22_release_more_than_reserved_rejected (test_outputs.DispatchEvoTests.test_22_release_more_than_reserved_rejected) ... ERROR
+test_23_leg_fsm_valid_and_invalid_transitions (test_outputs.DispatchEvoTests.test_23_leg_fsm_valid_and_invalid_transitions) ... ERROR
+test_24_leg_cancel_releases_vehicle_capacity (test_outputs.DispatchEvoTests.test_24_leg_cancel_releases_vehicle_capacity) ... ERROR
+test_25_dispatch_v1_parity_and_routing (test_outputs.DispatchEvoTests.test_25_dispatch_v1_parity_and_routing) ... FAIL
+test_26_dispatch_v1_rejects_non_positive_weight (test_outputs.DispatchEvoTests.test_26_dispatch_v1_rejects_non_positive_weight) ... FAIL
+test_27_split_dispatch_rejects_negative_or_mismatched_weight (test_outputs.DispatchEvoTests.test_27_split_dispatch_rejects_negative_or_mismatched_weight) ... ERROR
+test_28_split_dispatch_exact_largest_remainder_fee_conservation (test_outputs.DispatchEvoTests.test_28_split_dispatch_exact_largest_remainder_fee_conservation) ... ERROR
+test_29_split_dispatch_atomic_rollback_on_second_leg_capacity_fail (test_outputs.DispatchEvoTests.test_29_split_dispatch_atomic_rollback_on_second_leg_capacity_fail) ... ERROR
+test_30_split_dispatch_atomic_rollback_on_hazmat_mismatch (test_outputs.DispatchEvoTests.test_30_split_dispatch_atomic_rollback_on_hazmat_mismatch) ... ERROR
+test_31_split_dispatch_utc_due_at_normalized (test_outputs.DispatchEvoTests.test_31_split_dispatch_utc_due_at_normalized) ... ERROR
+test_32_split_dispatch_rejects_naive_due_at (test_outputs.DispatchEvoTests.test_32_split_dispatch_rejects_naive_due_at) ... ERROR
+test_33_sla_utc_timezone_cutoff (test_outputs.DispatchEvoTests.test_33_sla_utc_timezone_cutoff) ... ERROR
+test_34_sla_cold_chain_excursion_penalty (test_outputs.DispatchEvoTests.test_34_sla_cold_chain_excursion_penalty) ... ERROR
+test_35_sla_half_up_rounding_boundary (test_outputs.DispatchEvoTests.test_35_sla_half_up_rounding_boundary) ... ERROR
+test_36_settlement_hook_idempotent_no_duplicate_fire (test_outputs.DispatchEvoTests.test_36_settlement_hook_idempotent_no_duplicate_fire) ... ERROR
+test_37_audit_chain_detects_forged_prev_hash (test_outputs.DispatchEvoTests.test_37_audit_chain_detects_forged_prev_hash) ... ERROR
+test_38_audit_chain_detects_payload_tamper (test_outputs.DispatchEvoTests.test_38_audit_chain_detects_payload_tamper) ... ERROR
+test_39_sla_rejects_naive_timestamps (test_outputs.DispatchEvoTests.test_39_sla_rejects_naive_timestamps) ... ERROR
+test_40_end_to_end_split_cold_hazmat_sla_settlement (test_outputs.DispatchEvoTests.test_40_end_to_end_split_cold_hazmat_sla_settlement) ... ERROR
+
+======================================================================
+ERROR: test_09_best_route_same_origin_dest (test_outputs.DispatchEvoTests.test_09_best_route_same_origin_dest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 91, in test_09_best_route_same_origin_dest
+    r = self.routes.find_best_route("HUB-A", "HUB-A")
+  File "environment/app/route_graph.py", line 20, in find_best_route
+    raise NotImplementedError("Cycle-safe multi-hub routing not implemented")
+NotImplementedError: Cycle-safe multi-hub routing not implemented
+
+======================================================================
+ERROR: test_10_best_route_multi_hub_shortest_path (test_outputs.DispatchEvoTests.test_10_best_route_multi_hub_shortest_path)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 96, in test_10_best_route_multi_hub_shortest_path
+    r = self.routes.find_best_route("HUB-A", "HUB-E")
+  File "environment/app/route_graph.py", line 20, in find_best_route
+    raise NotImplementedError("Cycle-safe multi-hub routing not implemented")
+NotImplementedError: Cycle-safe multi-hub routing not implemented
+
+======================================================================
+ERROR: test_11_best_route_terminates_on_cyclic_unreachable (test_outputs.DispatchEvoTests.test_11_best_route_terminates_on_cyclic_unreachable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 104, in test_11_best_route_terminates_on_cyclic_unreachable
+    self.routes.find_best_route("HUB-B", "HUB-A")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "environment/app/route_graph.py", line 20, in find_best_route
+    raise NotImplementedError("Cycle-safe multi-hub routing not implemented")
+NotImplementedError: Cycle-safe multi-hub routing not implemented
+
+======================================================================
+ERROR: test_12_best_route_cold_chain_excludes_non_cold_edges (test_outputs.DispatchEvoTests.test_12_best_route_cold_chain_excludes_non_cold_edges)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 108, in test_12_best_route_cold_chain_excludes_non_cold_edges
+    self.routes.update_edge_cost("HUB-A", "HUB-C", 1)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "environment/app/route_graph.py", line 23, in update_edge_cost
+    raise NotImplementedError("Edge cost update with cache invalidation not implemented")
+NotImplementedError: Edge cost update with cache invalidation not implemented
+
+======================================================================
+ERROR: test_13_update_edge_cost_invalidates_cache (test_outputs.DispatchEvoTests.test_13_update_edge_cost_invalidates_cache)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 117, in test_13_update_edge_cost_invalidates_cache
+    r1 = self.routes.find_best_route("HUB-A", "HUB-E")
+  File "environment/app/route_graph.py", line 20, in find_best_route
+    raise NotImplementedError("Cycle-safe multi-hub routing not implemented")
+NotImplementedError: Cycle-safe multi-hub routing not implemented
+
+======================================================================
+ERROR: test_14_update_edge_cost_rejects_invalid (test_outputs.DispatchEvoTests.test_14_update_edge_cost_rejects_invalid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 127, in test_14_update_edge_cost_rejects_invalid
+    self.routes.update_edge_cost("HUB-A", "HUB-B", 0)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "environment/app/route_graph.py", line 23, in update_edge_cost
+    raise NotImplementedError("Edge cost update with cache invalidation not implemented")
+NotImplementedError: Edge cost update with cache invalidation not implemented
+
+======================================================================
+ERROR: test_15_best_route_unknown_hub_raises (test_outputs.DispatchEvoTests.test_15_best_route_unknown_hub_raises)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 135, in test_15_best_route_unknown_hub_raises
+    self.routes.find_best_route("HUB-Z", "HUB-E")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "environment/app/route_graph.py", line 20, in find_best_route
+    raise NotImplementedError("Cycle-safe multi-hub routing not implemented")
+NotImplementedError: Cycle-safe multi-hub routing not implemented
+
+======================================================================
+ERROR: test_16_route_cache_returns_defensive_copy (test_outputs.DispatchEvoTests.test_16_route_cache_returns_defensive_copy)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 138, in test_16_route_cache_returns_defensive_copy
+    r1 = self.routes.find_best_route("HUB-A", "HUB-B")
+  File "environment/app/route_graph.py", line 20, in find_best_route
+    raise NotImplementedError("Cycle-safe multi-hub routing not implemented")
+NotImplementedError: Cycle-safe multi-hub routing not implemented
+
+======================================================================
+ERROR: test_17_reserve_and_release_capacity (test_outputs.DispatchEvoTests.test_17_reserve_and_release_capacity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 145, in test_17_reserve_and_release_capacity
+    v = self.fleet.reserve_capacity("VEH-STD-1", 40)
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+NotImplementedError: Atomic capacity reservation not implemented
+
+======================================================================
+ERROR: test_18_reserve_capacity_rejects_oversell (test_outputs.DispatchEvoTests.test_18_reserve_capacity_rejects_oversell)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 153, in test_18_reserve_capacity_rejects_oversell
+    self.fleet.reserve_capacity("VEH-STD-1", 80)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+NotImplementedError: Atomic capacity reservation not implemented
+
+======================================================================
+ERROR: test_20_reserve_capacity_enforces_hazmat (test_outputs.DispatchEvoTests.test_20_reserve_capacity_enforces_hazmat)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 188, in test_20_reserve_capacity_enforces_hazmat
+    self.fleet.reserve_capacity("VEH-STD-1", 10, hazmat=True)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+NotImplementedError: Atomic capacity reservation not implemented
+
+======================================================================
+ERROR: test_21_reserve_capacity_enforces_cold_chain (test_outputs.DispatchEvoTests.test_21_reserve_capacity_enforces_cold_chain)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 194, in test_21_reserve_capacity_enforces_cold_chain
+    self.fleet.reserve_capacity("VEH-STD-1", 10, requires_cold=True)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "environment/app/fleet_pool.py", line 37, in reserve_capacity
+    raise NotImplementedError("Atomic capacity reservation not implemented")
+NotImplementedError: Atomic capacity reservation not implemented
+
+======================================================================
+ERROR: test_22_release_more_than_reserved_rejected (test_outputs.DispatchEvoTests.test_22_release_more_than_reserved_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 200, in test_22_release_more_than_reserved_rejected
+    self.fleet.release_capacity("VEH-STD-1", 5)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "environment/app/fleet_pool.py", line 40, in release_capacity
+    raise NotImplementedError("Capacity release not implemented")
+NotImplementedError: Capacity release not implemented
+
+======================================================================
+ERROR: test_23_leg_fsm_valid_and_invalid_transitions (test_outputs.DispatchEvoTests.test_23_leg_fsm_valid_and_invalid_transitions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 203, in test_23_leg_fsm_valid_and_invalid_transitions
+    order = self.intake.dispatch_split_v2(
+        "HUB-A", "HUB-E", 30, 1000,
+        [{"vehicle_id": "VEH-STD-1", "weight_kg": 30}],
+    )
+  File "environment/app/order_intake.py", line 49, in dispatch_split_v2
+    raise NotImplementedError("Split-shipment dispatch not implemented")
+NotImplementedError: Split-shipment dispatch not implemented
+
+======================================================================
+ERROR: test_24_leg_cancel_releases_vehicle_capacity (test_outputs.DispatchEvoTests.test_24_leg_cancel_releases_vehicle_capacity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 221, in test_24_leg_cancel_releases_vehicle_capacity
+    order = self.intake.dispatch_split_v2(
+        "HUB-A", "HUB-E", 30, 1000,
+        [{"vehicle_id": "VEH-STD-1", "weight_kg": 30}],
+    )
+  File "environment/app/order_intake.py", line 49, in dispatch_split_v2
+    raise NotImplementedError("Split-shipment dispatch not implemented")
+NotImplementedError: Split-shipment dispatch not implemented
+
+======================================================================
+ERROR: test_27_split_dispatch_rejects_negative_or_mismatched_weight (test_outputs.DispatchEvoTests.test_27_split_dispatch_rejects_negative_or_mismatched_weight)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 248, in test_27_split_dispatch_rejects_negative_or_mismatched_weight
+    self.intake.dispatch_split_v2(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        "HUB-A", "HUB-E", -10, 1000,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        [{"vehicle_id": "VEH-STD-1", "weight_kg": -10}],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "environment/app/order_intake.py", line 49, in dispatch_split_v2
+    raise NotImplementedError("Split-shipment dispatch not implemented")
+NotImplementedError: Split-shipment dispatch not implemented
+
+======================================================================
+ERROR: test_28_split_dispatch_exact_largest_remainder_fee_conservation (test_outputs.DispatchEvoTests.test_28_split_dispatch_exact_largest_remainder_fee_conservation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 259, in test_28_split_dispatch_exact_largest_remainder_fee_conservation
+    order = self.intake.dispatch_split_v2(
+        "HUB-A", "HUB-E", 3, 100,
+    ...<4 lines>...
+        ],
+    )
+  File "environment/app/order_intake.py", line 49, in dispatch_split_v2
+    raise NotImplementedError("Split-shipment dispatch not implemented")
+NotImplementedError: Split-shipment dispatch not implemented
+
+======================================================================
+ERROR: test_29_split_dispatch_atomic_rollback_on_second_leg_capacity_fail (test_outputs.DispatchEvoTests.test_29_split_dispatch_atomic_rollback_on_second_leg_capacity_fail)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 275, in test_29_split_dispatch_atomic_rollback_on_second_leg_capacity_fail
+    self.intake.dispatch_split_v2(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        "HUB-A", "HUB-E", 110, 2000,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        order_id="ORD-ROLLBACK-1",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "environment/app/order_intake.py", line 49, in dispatch_split_v2
+    raise NotImplementedError("Split-shipment dispatch not implemented")
+NotImplementedError: Split-shipment dispatch not implemented
+
+======================================================================
+ERROR: test_30_split_dispatch_atomic_rollback_on_hazmat_mismatch (test_outputs.DispatchEvoTests.test_30_split_dispatch_atomic_rollback_on_hazmat_mismatch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 290, in test_30_split_dispatch_atomic_rollback_on_hazmat_mismatch
+    self.intake.dispatch_split_v2(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        "HUB-A", "HUB-E", 40, 1500,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        order_id="ORD-HAZ-FAIL",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "environment/app/order_intake.py", line 49, in dispatch_split_v2
+    raise NotImplementedError("Split-shipment dispatch not implemented")
+NotImplementedError: Split-shipment dispatch not implemented
+
+======================================================================
+ERROR: test_31_split_dispatch_utc_due_at_normalized (test_outputs.DispatchEvoTests.test_31_split_dispatch_utc_due_at_normalized)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 304, in test_31_split_dispatch_utc_due_at_normalized
+    order = self.intake.dispatch_split_v2(
+        "HUB-A", "HUB-D", 20, 900,
+    ...<2 lines>...
+        due_at="2026-05-01T08:00:00+08:00",
+    )
+  File "environment/app/order_intake.py", line 49, in dispatch_split_v2
+    raise NotImplementedError("Split-shipment dispatch not implemented")
+NotImplementedError: Split-shipment dispatch not implemented
+
+======================================================================
+ERROR: test_32_split_dispatch_rejects_naive_due_at (test_outputs.DispatchEvoTests.test_32_split_dispatch_rejects_naive_due_at)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 315, in test_32_split_dispatch_rejects_naive_due_at
+    self.intake.dispatch_split_v2(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        "HUB-A", "HUB-D", 20, 900,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+        [{"vehicle_id": "VEH-COLD-1", "weight_kg": 20}],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        due_at="2026-05-01T08:00:00",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "environment/app/order_intake.py", line 49, in dispatch_split_v2
+    raise NotImplementedError("Split-shipment dispatch not implemented")
+NotImplementedError: Split-shipment dispatch not implemented
+
+======================================================================
+ERROR: test_33_sla_utc_timezone_cutoff (test_outputs.DispatchEvoTests.test_33_sla_utc_timezone_cutoff)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 324, in test_33_sla_utc_timezone_cutoff
+    on_time = self.sla.evaluate_sla(
+        "ORD-SEED-001", "2026-06-01T08:00:00+08:00", "2026-05-31T19:00:00-05:00", 1000
+    )
+  File "environment/app/sla_monitor.py", line 22, in evaluate_sla
+    raise NotImplementedError("UTC SLA evaluation not implemented")
+NotImplementedError: UTC SLA evaluation not implemented
+
+======================================================================
+ERROR: test_34_sla_cold_chain_excursion_penalty (test_outputs.DispatchEvoTests.test_34_sla_cold_chain_excursion_penalty)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 338, in test_34_sla_cold_chain_excursion_penalty
+    self.sla.record_temp_reading("ORD-SEED-003", 50, "2026-06-01T01:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "environment/app/sla_monitor.py", line 12, in record_temp_reading
+    raise NotImplementedError("Cold-chain temperature reading not implemented")
+NotImplementedError: Cold-chain temperature reading not implemented
+
+======================================================================
+ERROR: test_35_sla_half_up_rounding_boundary (test_outputs.DispatchEvoTests.test_35_sla_half_up_rounding_boundary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 351, in test_35_sla_half_up_rounding_boundary
+    res = self.sla.evaluate_sla("ORD-SEED-001", "2026-06-01T00:00:00Z", "2026-06-01T00:01:00Z", 5)
+  File "environment/app/sla_monitor.py", line 22, in evaluate_sla
+    raise NotImplementedError("UTC SLA evaluation not implemented")
+NotImplementedError: UTC SLA evaluation not implemented
+
+======================================================================
+ERROR: test_36_settlement_hook_idempotent_no_duplicate_fire (test_outputs.DispatchEvoTests.test_36_settlement_hook_idempotent_no_duplicate_fire)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 356, in test_36_settlement_hook_idempotent_no_duplicate_fire
+    s1 = self.settle.emit_settlement("ORD-SEED-001", 1500, "stl-key-1", settled_at="2026-06-01T12:00:00Z")
+  File "environment/app/settlement_hook.py", line 21, in emit_settlement
+    raise NotImplementedError("Idempotent settlement hook not implemented")
+NotImplementedError: Idempotent settlement hook not implemented
+
+======================================================================
+ERROR: test_37_audit_chain_detects_forged_prev_hash (test_outputs.DispatchEvoTests.test_37_audit_chain_detects_forged_prev_hash)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 365, in test_37_audit_chain_detects_forged_prev_hash
+    self.settle.append_audit_event("ev.one", "ops", {"k": 1}, "2026-06-01T00:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "environment/app/settlement_hook.py", line 33, in append_audit_event
+    raise NotImplementedError("Audit event chaining not implemented")
+NotImplementedError: Audit event chaining not implemented
+
+======================================================================
+ERROR: test_38_audit_chain_detects_payload_tamper (test_outputs.DispatchEvoTests.test_38_audit_chain_detects_payload_tamper)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 378, in test_38_audit_chain_detects_payload_tamper
+    self.settle.append_audit_event("ev.one", "ops", {"payout": 100}, "2026-06-01T00:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "environment/app/settlement_hook.py", line 33, in append_audit_event
+    raise NotImplementedError("Audit event chaining not implemented")
+NotImplementedError: Audit event chaining not implemented
+
+======================================================================
+ERROR: test_39_sla_rejects_naive_timestamps (test_outputs.DispatchEvoTests.test_39_sla_rejects_naive_timestamps)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 387, in test_39_sla_rejects_naive_timestamps
+    self.sla.record_temp_reading("ORD-SEED-003", 50, "2026-06-01T01:00:00")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "environment/app/sla_monitor.py", line 12, in record_temp_reading
+    raise NotImplementedError("Cold-chain temperature reading not implemented")
+NotImplementedError: Cold-chain temperature reading not implemented
+
+======================================================================
+ERROR: test_40_end_to_end_split_cold_hazmat_sla_settlement (test_outputs.DispatchEvoTests.test_40_end_to_end_split_cold_hazmat_sla_settlement)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 393, in test_40_end_to_end_split_cold_hazmat_sla_settlement
+    order = self.intake.dispatch_split_v2(
+        "HUB-A", "HUB-E", 40, 2000,
+    ...<3 lines>...
+        due_at="2026-07-01T08:00:00+08:00",
+    )
+  File "environment/app/order_intake.py", line 49, in dispatch_split_v2
+    raise NotImplementedError("Split-shipment dispatch not implemented")
+NotImplementedError: Split-shipment dispatch not implemented
+
+======================================================================
+FAIL: test_19_reserve_capacity_12_threads_no_oversell (test_outputs.DispatchEvoTests.test_19_reserve_capacity_12_threads_no_oversell)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 182, in test_19_reserve_capacity_12_threads_no_oversell
+    self.assertEqual(ok_cnt, 5)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: 0 != 5
+
+======================================================================
+FAIL: test_25_dispatch_v1_parity_and_routing (test_outputs.DispatchEvoTests.test_25_dispatch_v1_parity_and_routing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 236, in test_25_dispatch_v1_parity_and_routing
+    self.assertEqual(res["route_path"], ["HUB-A", "HUB-B", "HUB-C", "HUB-D", "HUB-E"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['HUB-A', 'HUB-E'] != ['HUB-A', 'HUB-B', 'HUB-C', 'HUB-D', 'HUB-E']
+
+First differing element 1:
+'HUB-E'
+'HUB-B'
+
+Second list contains 3 additional elements.
+First extra element 2:
+'HUB-C'
+
+- ['HUB-A', 'HUB-E']
++ ['HUB-A', 'HUB-B', 'HUB-C', 'HUB-D', 'HUB-E']
+
+======================================================================
+FAIL: test_26_dispatch_v1_rejects_non_positive_weight (test_outputs.DispatchEvoTests.test_26_dispatch_v1_rejects_non_positive_weight)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_outputs.py", line 239, in test_26_dispatch_v1_rejects_non_positive_weight
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.322s
+
+FAILED (failures=3, errors=29)
